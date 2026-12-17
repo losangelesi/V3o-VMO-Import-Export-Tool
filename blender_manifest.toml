@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "em4v3oimporter"
+version = "1.5.0"
+name = "EM4 v3o importer/exporter"
+tagline = "Import and export Emergency 4 v3o models and vmo skeletons"
+maintainer = "losiii"
+type = "add-on"
+
+tags = ["Import-Export", "Game Engine"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-2.0-or-later",
+]
+
+[permissions]
+files = "Read and write Emergency 4 models, skeletons and textures"
